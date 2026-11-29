@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d211f">
+<title>飛行藝術家 Flightartist｜高雄鼓山客製刺青・SMP 紋髮・人物紀念畫</title>
+<meta name="description" content="飛行藝術家 Flightartist 是 Ray 在高雄鼓山的預約制工作室。瀏覽客製刺青、SMP 紋髮與手繪人物紀念畫作品，透過 LINE 與 Ray 討論設計及預約。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="飛行藝術家 Flightartist｜高雄鼓山工作室">
+<meta property="og:description" content="Ray 的客製刺青、SMP 紋髮與手繪人物紀念畫。瀏覽作品，預約一對一諮詢。">
+<meta property="og:image" content="assets/studio.webp">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preload" href="assets/studio.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="details.css">
+<script src="works-available.js" defer></script>
+<script src="gallery.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a href="#top" class="brand" aria-label="飛行藝術家 Flightartist 首頁"><img class="original-mark" src="assets/brand-mark.png" width="60" height="44" alt=""><span class="wordmark" lang="en">Flightartist<span class="brand-cn">飛行藝術家</span></span></a>
+  <nav id="main-menu" aria-label="主選單">
+   <a href="#works">作品集</a><a href="#services">工作室服務</a><a href="#artist">關於 Ray</a><a href="#faq">常見問題</a><a href="#contact">聯絡資訊</a>
+  </nav>
+  <div class="mast-actions"><a class="book" href="https://line.me/ti/p/~cafa1102" target="_blank" rel="noopener noreferrer">LINE 預約</a><button class="menu-toggle" type="button" aria-controls="main-menu" aria-expanded="false" aria-label="開啟選單"><span></span><span></span></button></div>
+ </div>
+</header>
+<main id="main">
+<section class="opening" aria-labelledby="opening-title">
+ <div class="opening-text">
+  <p class="opening-loc"><span></span>高雄鼓山<span class="divider">/</span><span lang="en">KAOHSIUNG, TAIWAN</span></p>
+  <h1 id="opening-title">一支針，<br>一段故事<span class="ink-stop">。</span></h1>
+  <p class="opening-copy">我是 Ray，曾經是飛行教官。如今在鼓山的工作室，用客製刺青、SMP 紋髮與手繪紀念畫，記下你的故事。</p>
+  <div class="hero-links"><a class="primary" href="#works">瀏覽精選作品</a><a class="secondary" href="#artist">認識 Ray</a></div>
+ </div>
+ <div class="opening-photo"><img src="assets/studio.webp" width="1536" height="1024" alt="工作室品牌情境圖，黑手套握著刺青筆，筆尖停在羽毛素描上方。" fetchpriority="high"></div>
+</section>
+<section class="fa-gallery" id="works" aria-labelledby="fa-works-heading">
+  <div class="fa-gallery__inner">
+    <header class="fa-gallery__head">
+      <div>
+        <p class="fa-gallery__eyebrow" lang="en">SELECTED WORK</p>
+        <h2 id="fa-works-heading">精選作品</h2>
+      </div>
+      <div class="fa-gallery__filters" role="group" aria-label="作品分類" hidden>
+        <button type="button" data-work-category="selected" aria-pressed="true">精選</button>
+        <button type="button" data-work-category="tattoo" aria-pressed="false">客製刺青</button>
+        <button type="button" data-work-category="smp" aria-pressed="false">SMP 紋髮</button>
+        <button type="button" data-work-category="portrait" aria-pressed="false">人物紀念畫</button>
+      </div>
+    </header>
+    <p class="fa-gallery__assist" id="fa-works-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <div class="fa-gallery__grid" id="fa-work-grid"></div>
+    <div class="fa-gallery__more">
+      <a href="https://www.instagram.com/flightartist1102" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.4" cy="6.8" r=".8" fill="currentColor" stroke="none"></circle></svg>
+        到 Instagram 看更多作品
+      </a>
+    </div>
+  </div>
+  <dialog class="fa-gallery__dialog" aria-labelledby="fa-dialog-title" aria-describedby="fa-dialog-caption">
+    <div class="fa-gallery__lightbox">
+      <div class="fa-gallery__toolbar">
+        <span class="fa-gallery__counter" aria-hidden="true"></span>
+        <button type="button" class="fa-gallery__close">關閉 <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="fa-gallery__media"></div>
+      <div class="fa-gallery__dialog-foot">
+        <div class="fa-gallery__dialog-info">
+          <h3 id="fa-dialog-title"></h3>
+          <p id="fa-dialog-caption"></p>
+        </div>
+        <div class="fa-gallery__switch">
+          <button type="button" data-lightbox-move="-1" aria-label="上一件作品">上一件</button>
+          <button type="button" data-lightbox-move="1" aria-label="下一件作品">下一件</button>
+        </div>
+      </div>
+      <p class="fa-gallery__assist" role="status" aria-live="polite" aria-atomic="true" data-lightbox-status></p>
+    </div>
+  </dialog>
+</section>
+<section id="services" class="fa-detail fa-services" aria-labelledby="services-title">
+  <div class="fa-detail-wrap fa-service-layout">
+    <header class="fa-detail-intro">
+      <p class="fa-kicker" lang="en">Services</p>
+      <h2 id="services-title">工作室服務</h2>
+    </header>
+    <div class="fa-service-list">
+      <article class="fa-service">
+        <h3>客製刺青 <span lang="en">Custom tattoo</span></h3>
+        <p>從想紀念的人、毛孩或一段經歷開始。Ray 依施作部位的線條繪製構圖，和你一起調整，確認圖稿與位置後再上針。</p>
+        <p class="fa-service-meta">韓式微刺青、故事刺青、寵物刺青、舊圖修改與遮蓋</p>
+        <a class="service-works-link" data-filter-works="tattoo" href="#works">瀏覽刺青作品</a>
+      </article>
+      <article class="fa-service">
+        <h3>SMP 紋髮 <span lang="en">Scalp micropigmentation</span></h3>
+        <p>依髮色、膚色與臉型，以細小色點模擬髮根。可討論髮際線、分線、後髮旋與平頭造型的修飾，疤痕部位需先評估。</p>
+        <p class="fa-service-meta">報價含半年內補色一次</p>
+        <a class="service-works-link" data-filter-works="smp" href="#works">瀏覽紋髮作品</a>
+      </article>
+      <article class="fa-service">
+        <h3>人物紀念畫 <span lang="en">Custom portrait</span></h3>
+        <p>以照片為底，手繪專屬 Q 版人物。制服、場景、日期與想說的話，都可以畫進同一張作品裡。</p>
+        <p class="fa-service-meta">婚禮、生日、退伍榮退、升遷與卸任贈禮</p>
+        <a class="service-works-link" data-filter-works="portrait" href="#works">瀏覽紀念畫作品</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="artist" class="fa-detail fa-artist" aria-labelledby="artist-title">
+  <div class="fa-detail-wrap fa-artist-layout">
+    <header class="fa-detail-intro">
+      <p class="fa-kicker" lang="en">The artist</p>
+      <h2 id="artist-title">關於 Ray</h2>
+    </header>
+    <div class="fa-artist-body">
+      <blockquote>「曾經天空是我的畫布，<br>用學飛行的態度面對現在的專業。」</blockquote>
+      <p>Ray 曾任空軍 BH-1900 飛行教官。退役後，他把飛行前逐項確認的習慣帶進工作室，從核對圖稿、確認位置，到使用拋棄式針具、每位客人施作後消毒環境，逐一落實。</p>
+      <details class="fa-training">
+        <summary>專業訓練與證照 <span class="fa-expand" aria-hidden="true"></span></summary>
+        <ul>
+          <li>國家美容丙級</li><li>荷森紋髮學院認證</li>
+          <li>韓國 REGAIN 髮際線及鬢角研習</li><li>韓式微刺青一級</li><li>頭皮管理雙證術士</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="fa-detail fa-faq" aria-labelledby="faq-title">
+  <div class="fa-detail-wrap fa-faq-layout">
+    <header class="fa-detail-intro">
+      <p class="fa-kicker" lang="en">Studio FAQ</p>
+      <h2 id="faq-title">來之前，先了解</h2>
+    </header>
+    <div class="fa-questions">
+      <details>
+        <summary>第一次諮詢，要準備什麼？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>刺青可先提供參考圖、想施作的部位與背後的故事。詢問紋髮時，可以說明想修飾的範圍。訂製紀念畫可準備人物照片、贈禮場合，以及想放進畫裡的文字或日期。</p>
+      </details>
+      <details>
+        <summary>可以先看刺青設計嗎？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>可以。Ray 會和你討論專屬圖稿，施作當天也會再次確認設計與位置。</p>
+      </details>
+      <details>
+        <summary>費用和施作次數怎麼算？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>刺青與紋髮的費用依面積、設計複雜度與施作次數評估，諮詢後提供報價及預估次數。訂金為報價的三分之一。</p>
+      </details>
+      <details>
+        <summary>紋髮和植髮有什麼差別？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>SMP 紋髮以色點呈現髮根的視覺效果。若期望實際增加毛髮，可向醫師諮詢毛囊移植。</p>
+      </details>
+      <details>
+        <summary>施作時會痛嗎？有年齡或身體狀況限制嗎？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>疼痛感因人及部位而異，工作室不提供麻醉或舒緩藥品。未滿 18 歲須檢附家長同意切結書。若有傷口、皮膚發炎、懷孕、疾病或正在用藥，請先告知 Ray，並就個人情況諮詢醫師。</p>
+      </details>
+      <details>
+        <summary>刺青、紋髮完成後，如何照顧？ <span class="fa-expand" aria-hidden="true"></span></summary>
+        <p>請依工作室交代的方式照護施作部位。刺青癒合期間避免摳抓、泡澡、游泳與曝曬。紋髮後 24 小時內避免頭皮沾水及流汗，一週內避免游泳與泡湯。若紅腫加劇、發燒或出現異常分泌物，請盡速就醫並告知工作室。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fa-detail fa-contact" aria-labelledby="contact-title">
+  <div class="fa-detail-wrap fa-contact-layout">
+    <div class="fa-contact-intro">
+      <p class="fa-kicker" lang="en">Appointments</p>
+      <h2 id="contact-title">預約工作室</h2>
+      <p>工作室採預約制。把想做的項目或一張參考圖傳給 Ray，一起討論設計與時段。</p>
+      <a class="fa-contact-primary" href="https://line.me/ti/p/~cafa1102" target="_blank" rel="noopener noreferrer">透過 LINE 諮詢</a>
+      <span class="fa-line-id">LINE ID <span>cafa1102</span></span>
+    </div>
+    <div class="fa-contact-info">
+      <dl>
+        <div><dt>工作室</dt><dd>高雄市鼓山區慶豐街 74 號 2 樓<br><a href="https://maps.app.goo.gl/GP3t7xbaf3kz2uKM8" target="_blank" rel="noopener noreferrer">開啟 Google 地圖</a></dd></div>
+        <div><dt>停車</dt><dd>華夏路與慶豐街口付費停車場</dd></div>
+        <div><dt>電話</dt><dd><a href="tel:0982351102">0982-351-102</a></dd></div>
+        <div><dt>社群</dt><dd class="fa-social"><a href="https://www.instagram.com/flightartist1102" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/share/1ACNzudvYn/" target="_blank" rel="noopener noreferrer">Facebook</a></dd></div>
+      </dl>
+      <p class="fa-booking-rule"><strong>預約與改期</strong>訂金為報價的三分之一。可改期兩次，須於施作前 3 天通知。爽約兩次將取消後續服務，訂金恕不退還。</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="endband"><div><a class="endname" href="#top" lang="en">Flightartist</a><span>© 飛行藝術家工作室</span></div><a href="#top">回到頁首</a></footer>
+</body></html>
