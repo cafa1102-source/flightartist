@@ -3,10 +3,10 @@
 
   const categories = { tattoo: '客製刺青', smp: 'SMP 紋髮', portrait: '人物紀念畫' };
   const works = [
+    { slug: 'dragon', type: 'tattoo', title: '龍', detail: '手臂・黑灰專屬設計' },
     { slug: 'tattoo-video-01', type: 'tattoo', title: '刺青作品影片 01', detail: '實際作品紀錄' },
     { slug: 'tattoo-video-02', type: 'tattoo', title: '刺青作品影片 02', detail: '實際作品紀錄' },
     { slug: 'lion', type: 'tattoo', title: '獅頭', detail: '下背・彩色專屬設計' },
-    { slug: 'dragon', type: 'tattoo', title: '龍', detail: '手臂・黑灰專屬設計' },
     { slug: 'rider', type: 'tattoo', title: '重機騎士', detail: '上臂・故事刺青' },
     { slug: 'fearless', type: 'tattoo', title: 'Fearless', detail: '手臂・字體設計定位' },
     { slug: 'scorpio', type: 'tattoo', title: '天蠍座星象', detail: '前臂・細線專屬設計' },
@@ -26,7 +26,7 @@
     { slug: 'onward', type: 'portrait', title: '衝衝衝', detail: '政治人物' },
     { slug: 'love-peace', type: 'portrait', title: 'Love and Peace', detail: '政治人物' }
   ];
-  const featured = { tattoo: 'lion', smp: 'hairline', portrait: 'pilot' };
+  const featured = { tattoo: 'dragon', smp: 'hairline', portrait: 'pilot' };
   const rootAssets = new Set(['brightest-star','buzz-cut','crown-density','crown-whorl','golden-eagle','hair-part','hairline','love-peace','no-fear','onward','pilot','women-crown']);
   const asset = (slug, extension) => (rootAssets.has(slug) ? 'assets/' : 'assets/work/') + slug + '.' + extension;
 
