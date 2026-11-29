@@ -55,3 +55,34 @@
 @media (min-width: 72rem) {
   .fa-detail .fa-detail-wrap { width: min(100% - 10rem, 78rem); }
 }
+
+
+/* Flightartist dark editorial theme */
+:root{--paper:#101010;--ink:#f1efe9;--muted:#b9b6ae;--rust:#c3a679;--rule:#383632;color-scheme:dark}
+.mast{background:#101010;border-color:#383632}
+.skip{background:#101010;color:#f1efe9}
+.book,.hero-links .primary{background:#c3a679;color:#101010;border-color:#c3a679}
+.book:hover,.hero-links .primary:hover{background:#e1c79c;color:#101010}
+.opening{background:#101010;color:#f1efe9}
+.opening-text{background:linear-gradient(115deg,#1c1c1c,#101010)}
+.opening-loc>span:first-child{background:#c3a679}
+.ink-stop{color:#c3a679}
+.opening-copy{color:#c9c5bd}
+.hero-links .secondary{color:#f1efe9;border-color:#c3a679}
+.endband{background:#090909;border-top:1px solid #383632}
+.fa-gallery{--fa-gallery-paper:#101010;--fa-gallery-ink:#f1efe9;--fa-gallery-muted:#b9b6ae;--fa-gallery-line:#383632;--fa-gallery-accent:#c3a679}
+.fa-gallery__filters button[aria-pressed="true"]{background:#c3a679;color:#101010}
+.fa-gallery__thumb{background:#1c1c1c;aspect-ratio:4/4}
+.fa-gallery__grid{gap:2rem clamp(.8rem,1.6vw,1.5rem)}
+.fa-gallery__dialog{background:#141414;border-color:#514a40}
+.fa-detail{--fa-paper:#151515;--fa-ink:#f1efe9;--fa-muted:#b9b6ae;--fa-edge:#383632;--fa-rust:#c3a679;border-top:1px solid #292929}
+.fa-detail.fa-artist{background:#101010;color:#f1efe9}
+.fa-detail.fa-faq{background:#151515}
+.fa-detail.fa-contact{background:#101010}
+.fa-detail .fa-service h3 span{color:#b9b6ae}
+.fa-artist .fa-kicker,.service-works-link{color:#c3a679}
+.fa-detail .fa-training,.fa-detail .fa-contact-info dl>div,.fa-detail .fa-booking-rule{border-color:#383632}
+.fa-detail .fa-contact-primary{background:#c3a679;color:#101010;border-color:#c3a679}
+.fa-detail .fa-contact-primary:hover{background:#e1c79c}
+.fa-detail h2,.fa-gallery h2{font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;letter-spacing:.045em}
+:where(a,button,summary):focus-visible{outline-color:#c3a679}
