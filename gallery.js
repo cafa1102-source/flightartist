@@ -3,6 +3,8 @@
 
   const categories = { tattoo: '客製刺青', smp: 'SMP 紋髮', portrait: '人物紀念畫' };
   const works = [
+    { slug: 'tattoo-video-01', type: 'tattoo', title: '刺青作品影片 01', detail: '實際作品紀錄' },
+    { slug: 'tattoo-video-02', type: 'tattoo', title: '刺青作品影片 02', detail: '實際作品紀錄' },
     { slug: 'lion', type: 'tattoo', title: '獅頭', detail: '下背・彩色專屬設計' },
     { slug: 'dragon', type: 'tattoo', title: '龍', detail: '手臂・黑灰專屬設計' },
     { slug: 'rider', type: 'tattoo', title: '重機騎士', detail: '上臂・故事刺青' },
