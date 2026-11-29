@@ -27,7 +27,8 @@
     { slug: 'love-peace', type: 'portrait', title: 'Love and Peace', detail: '政治人物' }
   ];
   const featured = { tattoo: 'lion', smp: 'hairline', portrait: 'pilot' };
-  const asset = (slug, extension) => 'assets/work/' + slug + '.' + extension;
+  const rootAssets = new Set(['brightest-star','buzz-cut','crown-density','crown-whorl','golden-eagle','hair-part','hairline','love-peace','no-fear','onward','pilot','women-crown']);
+  const asset = (slug, extension) => (rootAssets.has(slug) ? 'assets/' : 'assets/work/') + slug + '.' + extension;
 
   function initialize() {
     const section = document.getElementById('works');
