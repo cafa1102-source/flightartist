@@ -99,14 +99,14 @@
       }
       filters.hidden = !enabledWorks.length;
       if (category === 'selected') {
-        displayed = Object.keys(categories).map(key =>
-          enabledWorks.find(work => work.slug === featured[key]) || enabledWorks.find(work => work.type === key)
-        ).filter(Boolean);
+        const groups = Object.keys(categories).map(key => enabledWorks.filter(work => work.type === key));
+        displayed = [];
+        for (let i = 0; i < Math.max(...groups.map(group => group.length)); i++) for (const group of groups) if (group[i]) displayed.push(group[i]);
       } else {
         displayed = enabledWorks.filter(work => work.type === category);
       }
       grid.replaceChildren(...displayed.map(makeCard));
-      status.textContent = displayed.length ? (categories[category] || '精選作品') + '，共 ' + displayed.length + ' 件。' : '';
+      status.textContent = displayed.length ? (categories[category] || '全部作品') + '，共 ' + displayed.length + ' 件。' : '';
     }
 
     function selectCategory(key) {
